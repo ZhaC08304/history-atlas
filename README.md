@@ -1,6 +1,6 @@
 # History Atlas
 
-Maps for walking around a city and reading what happened where you stand. Each map is one HTML file that works offline once loaded.
+Maps for walking around a city and reading what happened where you stand. Each map is one HTML file. Open it once with a connection and it opens and reloads without one after that. When you are online you get the newest published version. You can add it to your phone's Home screen; open it from there once while online.
 
 - [Florence on foot](https://zhac08304.github.io/history-atlas/florence/): 86 stories and 6 walks
 
